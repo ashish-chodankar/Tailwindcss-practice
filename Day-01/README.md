@@ -1,9 +1,5 @@
 # Tailwind CSS Practice – Day 1
 
-This is the first day of my Tailwind CSS learning journey.
-
-Today I focused on learning the basics of Tailwind CSS and practiced different utility classes by creating simple examples.
-
 ## 📚 Topics Covered
 
 - Tailwind CSS Installation

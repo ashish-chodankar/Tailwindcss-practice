@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="output.css">
+</head>
+<body>
+    <!-- Flexbox -->
+     <h1 class="text-black font-bold text-4xl text-center pt-10 ">FlexBox</h1>
+
+     <!-- Flexrow -->
+     <div class="flex bg-gray-200 p-4 gap-5 mb-6">
+        <div class="bg-blue-700 text-white p-5">Box1</div>
+        <div class="bg-red-700 text-white p-5">Box2</div>
+        <div class="bg-blue-700 text-white p-5">Box3</div>
+     </div>
+     <!-- Flex Column -->
+      
+     <div class="flex flex-col bg-amber-100 p-4 gap-4 mb-6 ">
+        <div class="bg-blue-700 text-white p-5">Box1</div>
+        <div class="bg-red-700 text-white p-5">Box2</div>
+        <div class="bg-blue-700 text-white p-5">Box3</div>
+      </div>
+
+      <!-- justify center -->
+       <div class="flex bg-amber-50 justify-center p-4 mb-6">
+        <div class="bg-blue-700 text-white p-5">Box1</div>
+        <div class="bg-red-700 text-white p-5">Box2</div>
+        <div class="bg-fuchsia-700 text-white p-5">Box3</div>
+       </div>
+
+       <!-- justify-between -->
+        <div class="flex justify-between bg-amber-50 p-4 gap-4 mb-6">
+        <div class="bg-purple-700 text-white p-5">Box1</div>
+        <div class="bg-blue-700 text-white p-5">Box2</div>
+        <div class="bg-red-500 text-white p-5">Box3</div>
+        </div>
+
+        <!-- justify-around  -->
+    <div class="flex justify-around bg-amber-100 p-4 gap-4 mb-6">
+        <div class="bg-red-700 text-white p-5">Box1</div>
+        <div class="bg-blue-700 text-white p-5">Box2</div>
+        <div class="bg-indigo-700 text-white p-5">Box3</div>
+    </div>
+        <!-- justify-evenly -->
+    <div class="flex justify-evenly bg-amber-100 p-4 gap-4 mb-6">
+        <div class="bg-blue-700 text-white p-5">Box1</div>
+        <div class="bg-red-700 text-white p-5">Box2</div>
+        <div class="bg-blue-700 text-white p-5">Box3</div>
+    </div>
+
+    <div class="flex items-center bg-amber-100 h-40 p-4 gap-4 mb-6">
+        <div class="bg-blue-700 text-white p-5">Box1</div>
+        <div class="bg-emerald-700 text-white p-5">Box2</div>
+        <div class="bg-blue-700 text-white p-5">Box3</div>
+    </div>
+
+    <div class="flex items-start bg-amber-100 h-40 p-4 gap-4 mb-6">
+        <div class="bg-blue-700 text-white p-5">Box1</div>
+        <div class="bg-pink-700 text-white p-5">Box2</div>
+        <div class="bg-blue-700 text-white p-5">Box3</div>
+    </div>
+
+    <div class="flex items-end bg-amber-100 h-40 p-4 gap-4 mb-6">
+        <div class="bg-blue-700 text-white p-5">Box1</div>
+        <div class="bg-red-500 text-white p-5">Box2</div>
+        <div class="bg-pink-700 text-white p-5">Box3</div>
+    </div>
+
+    <!-- Flex Wrap -->
+<div class="flex flex-wrap gap-4 bg-gray-200 p-4">
+    <div class="bg-blue-500 text-white p-6">1</div>
+    <div class="bg-red-500 text-white p-6">2</div>
+    <div class="bg-green-500 text-white p-6">3</div>
+    <div class="bg-yellow-500 text-white p-6">4</div>
+    <div class="bg-purple-500 text-white p-6">5</div>
+    <div class="bg-pink-500 text-white p-6">6</div>
+</div>
+
+
+<h1 class="text-4xl font-bold text-center my-10">Grid</h1>
+    <div class="grid grid-cols-3 gap-6 p-6 bg-gray-300">
+        <div class="bg-pink-500 text-white p-6 text-center rounded-lg">1</div>
+        <div class="bg-blue-500 text-white p-6 text-center rounded-lg">1</div>
+        <div class="bg-olive-500 text-white p-6 text-center rounded-lg">1</div>
+        <div class="bg-indigo-500 text-white p-6 text-center rounded-lg">1</div>
+        <div class="bg-lime-500 text-white p-6 text-center rounded-lg">1</div>
+        <div class="bg-orange-500 text-white p-6 text-center rounded-lg">1</div>
+
+    </div>
+    <div class="grid grid-cols-3 gap-4 p-6 ">
+
+    <div class="bg-blue-500 text-white p-10 col-span-2">
+        Column Span 2
+    </div>
+
+    <div class="bg-red-500 text-white p-10 ">
+        Box
+    </div>
+    </div>
+
+    <h1 class="text-4xl font-bold text-center my-10">Position</h1>
+
+    <div class="relative bg-gray-300 h-64">
+
+    <div class="absolute top-5 left-5 bg-blue-500 text-white p-4">
+        Top Left
+    </div>
+
+    <div class="absolute bottom-5 right-5 bg-red-500 text-white p-4">
+        Bottom Right
+    </div>
+
+    </div>
+
+    <div class="fixed bottom-5 right-5 bg-green-600 z-50 text-white p-4 rounded-full">
+    Chat
+    </div>
+
+    <div class="sticky top-0 bg-blue-800 text-white p-4">
+        Sticky Navbar
+    </div>
+
+
+    <h1 class="text-4xl font-bold text-center my-10">Overflow</h1>
+
+<div class="w-40 h-40 overflow-auto border border-black p-4 ">
+
+Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fuga, officiis.
+Lorem ipsum dolor sit amet consectetur adipisicing elit.
+Lorem ipsum dolor sit amet consectetur adipisicing elit.
+Lorem ipsum dolor sit amet consectetur adipisicing elit.
+Lorem ipsum dolor sit amet consectetur adipisicing elit.
+
+</div>
+
+<br>
+
+<div class="w-64 overflow-hidden border border-red-500 p-4">
+
+This is a very very very very very long text that will be hidden.
+
+</div>
+
+<h1 class="text-4xl font-bold text-center my-10">
+Responsive
+</h1>
+
+<div class="bg-blue-500 md:bg-green-500 lg:bg-red-500 text-white p-10 text-center">
+
+Resize the browser.
+
+Small Screen → Blue
+
+Medium Screen → Green
+
+Large Screen → Red
+
+</div>
+
+<br>
+
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+
+    <div class="bg-blue-500 text-white p-10">Card 1</div>
+
+    <div class="bg-red-500 text-white p-10">Card 2</div>
+
+    <div class="bg-green-500 text-white p-10">Card 3</div>
+
+    <div class="bg-yellow-500 text-white p-10">Card 4</div>
+
+</div>
+
+</body>
+</html>
+
+
