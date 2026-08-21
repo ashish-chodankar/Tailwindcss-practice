@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind CSS - Day 5</title>
+    <link rel="stylesheet" href="output.css">
+</head>
+
+<body>
+
+    <!--BUTTONS -->
+
+    <h1 class="text-4xl font-bold text-center my-5 text-black">
+        Buttons
+    </h1>
+
+    <button
+        class="bg-emerald-500 text-white px-3 py-1 rounded hover:bg-emerald-950 transition duration-300 border border-blue-500 mx-10">
+        Primary
+    </button>
+
+    <button
+        class="bg-red-500 text-white px-5 py-2 rounded-full hover:bg-red-950 transition duration-300 mx-10 cursor-not-allowed">
+        Danger
+    </button>
+
+    <button
+        class="bg-blue-500 text-white px-8 py-4 rounded-none hover:bg-blue-950 transition duration-300 mx-10 opacity-50 cursor-pointer">
+        Success
+    </button>
+
+
+    <!--OUTLINE BUTTONS-->
+
+    <h1 class="text-4xl font-bold text-center my-10 text-black">
+        Outline Buttons
+    </h1>
+
+    <button
+        class="border border-blue-500 text-blue-500 px-6 py-3 rounded-lg hover:bg-blue-500 hover:text-white transition duration-300 mx-5">
+        Primary Outline
+    </button>
+
+    <button
+        class="border border-red-500 text-red-500 px-6 py-3 rounded-lg hover:bg-red-500 hover:text-white transition duration-300 mx-5">
+        Danger Outline
+    </button>
+
+    <button
+        class="border border-emerald-500 text-emerald-500 px-6 py-3 rounded-lg hover:bg-emerald-500 hover:text-white transition duration-300 mx-5">
+        Success Outline
+    </button>
+
+
+    <!-- CARDS -->
+
+    <h1 class="text-4xl font-bold text-center my-10 text-black">
+        Cards
+    </h1>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 p-6">
+
+       
+        <div
+            class="bg-white border border-gray-200 rounded-xl shadow-lg p-6 hover:scale-105 hover:shadow-2xl transition duration-300">
+
+            <div class="text-5xl text-center">
+                🚗
+            </div>
+
+            <h2 class="text-2xl font-bold text-center mt-4">
+                Fast Ride
+            </h2>
+
+            <p class="text-gray-600 text-center mt-3">
+                Book your ride quickly and travel comfortably.
+            </p>
+
+            <button
+                class="bg-blue-500 text-white px-5 py-2 rounded-lg hover:bg-blue-700 transition duration-300 mt-5 w-full">
+                Book Now
+            </button>
+
+        </div>
+
+
+        
+        <div
+            class="bg-white border border-gray-200 rounded-xl shadow-lg p-6 hover:scale-105 hover:shadow-2xl transition duration-300">
+
+            <div class="text-5xl text-center">
+                🛡️
+            </div>
+
+            <h2 class="text-2xl font-bold text-center mt-4">
+                Safe Ride
+            </h2>
+
+            <p class="text-gray-600 text-center mt-3">
+                Travel safely with trusted and verified drivers.
+            </p>
+
+            <button
+                class="bg-emerald-500 text-white px-5 py-2 rounded-lg hover:bg-emerald-700 transition duration-300 mt-5 w-full">
+                Learn More
+            </button>
+
+        </div>
+
+
+       
+        <div
+            class="bg-white border border-gray-200 rounded-xl shadow-lg p-6 hover:scale-105 hover:shadow-2xl transition duration-300">
+
+            <div class="text-5xl text-center">
+                💰
+            </div>
+
+            <h2 class="text-2xl font-bold text-center mt-4">
+                Best Price
+            </h2>
+
+            <p class="text-gray-600 text-center mt-3">
+                Get affordable prices with no hidden charges.
+            </p>
+
+            <button
+                class="bg-orange-500 text-white px-5 py-2 rounded-lg hover:bg-orange-700 transition duration-300 mt-5 w-full">
+                View Price
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!--NAVBAR-->
+
+    <h1 class="text-4xl font-bold text-center my-10 text-black">
+        Navbar
+    </h1>
+
+    <nav class="bg-gray-900 text-white p-4">
+
+        <div class="max-w-6xl mx-auto flex items-center justify-between">
+
+            <!-- Logo -->
+            <h2 class="text-2xl font-bold">
+                RideMate
+            </h2>
+
+            <!-- Navigation Links -->
+            <div class="hidden md:flex gap-6">
+
+                <a href="#" class="hover:text-blue-400 transition duration-300">
+                    Home
+                </a>
+
+                <a href="#" class="hover:text-blue-400 transition duration-300">
+                    About
+                </a>
+
+                <a href="#" class="hover:text-blue-400 transition duration-300">
+                    Services
+                </a>
+
+                <a href="#" class="hover:text-blue-400 transition duration-300">
+                    Contact
+                </a>
+
+            </div>
+
+            <!-- Login Button -->
+            <button
+                class="bg-blue-500 px-5 py-2 rounded-lg hover:bg-blue-700 transition duration-300">
+                Login
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- FORM-->
+
+    <h1 class="text-4xl font-bold text-center my-10 text-black">
+        Login Form
+    </h1>
+
+    <div
+        class="max-w-md mx-auto bg-white p-8 rounded-xl shadow-lg border border-gray-200 mb-10">
+
+        <h2 class="text-2xl font-bold text-center mb-6">
+            Welcome Back
+        </h2>
+
+        <!-- Name -->
+        <label class="block font-semibold mb-2">
+            Name
+        </label>
+
+        <input
+            type="text"
+            placeholder="Enter your name"
+            class="w-full border border-gray-300 rounded-lg px-4 py-3 mb-5 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-200">
+
+
+        <!-- Email -->
+        <label class="block font-semibold mb-2">
+            Email
+        </label>
+
+        <input
+            type="email"
+            placeholder="Enter your email"
+            class="w-full border border-gray-300 rounded-lg px-4 py-3 mb-5 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-200">
+
+
+        <!-- Password -->
+        <label class="block font-semibold mb-2">
+            Password
+        </label>
+
+        <input
+            type="password"
+            placeholder="Enter your password"
+            class="w-full border border-gray-300 rounded-lg px-4 py-3 mb-6 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-200">
+
+
+        <!-- Submit -->
+        <button
+            class="w-full bg-blue-500 text-white py-3 rounded-lg hover:bg-blue-700 hover:scale-105 transition duration-300">
+            Login
+        </button>
+
+    </div>
+
+</body>
+
+</html>
